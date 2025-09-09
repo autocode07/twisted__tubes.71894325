@@ -1,0 +1,8 @@
+/docs/_build
+.tox
+/dist
+/build
+twisted.system
+zope.interface.system
+apidocs/
+*.egg-info
