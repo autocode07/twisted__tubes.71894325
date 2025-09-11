@@ -259,7 +259,7 @@ class _PlaceholderPause(object):
 
 
 @implementer(IDrain)
-class _SiphonDrain(_SiphonPiece):
+class _SiphonDrain():
     """
     Implementation of L{IDrain} for L{_Siphon}.
     """
